@@ -1,0 +1,29 @@
+{
+  "": {
+    "swift-dependencies": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/master.swiftdeps"
+  },
+  "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/checkouts/swift-log/Sources/Logging/Locks.swift": {
+    "dependencies": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/Locks.d",
+    "object": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/Locks.swift.o",
+    "swiftmodule": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/Locks~partial.swiftmodule",
+    "swift-dependencies": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/Locks.swiftdeps"
+  },
+  "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/checkouts/swift-log/Sources/Logging/LogHandler.swift": {
+    "dependencies": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/LogHandler.d",
+    "object": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/LogHandler.swift.o",
+    "swiftmodule": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/LogHandler~partial.swiftmodule",
+    "swift-dependencies": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/LogHandler.swiftdeps"
+  },
+  "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/checkouts/swift-log/Sources/Logging/Logging.swift": {
+    "dependencies": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/Logging.d",
+    "object": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/Logging.swift.o",
+    "swiftmodule": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/Logging~partial.swiftmodule",
+    "swift-dependencies": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/Logging.swiftdeps"
+  },
+  "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/checkouts/swift-log/Sources/Logging/MetadataProvider.swift": {
+    "dependencies": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/MetadataProvider.d",
+    "object": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/MetadataProvider.swift.o",
+    "swiftmodule": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/MetadataProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/Logging.build/MetadataProvider.swiftdeps"
+  }
+}

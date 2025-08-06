@@ -1,0 +1,4 @@
+module SystemPackage {
+    header "/Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study - IT/IOS Developer/Kodeco 18-11-2023/Books/08. Modern Concurrency in Swift - Working/00-book-server/.build/arm64-apple-macosx/debug/SystemPackage.build/SystemPackage-Swift.h"
+    requires objc
+}

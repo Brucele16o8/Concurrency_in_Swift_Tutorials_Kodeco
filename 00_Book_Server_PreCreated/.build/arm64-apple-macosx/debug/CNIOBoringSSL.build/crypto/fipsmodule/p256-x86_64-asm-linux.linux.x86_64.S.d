@@ -1,0 +1,4 @@
+dependencies: \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.1.sdk/usr/include/Darwin.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.1.sdk/usr/include/mach-o/module.modulemap \
+  /Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study\ -\ IT/IOS\ Developer/Kodeco\ 18-11-2023/Books/08.\ Modern\ Concurrency\ in\ Swift\ -\ Working/00-book-server/.build/checkouts/swift-nio-ssl/Sources/CNIOBoringSSL/crypto/fipsmodule/p256-x86_64-asm-linux.linux.x86_64.S
