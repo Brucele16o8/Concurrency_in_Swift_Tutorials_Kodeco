@@ -41,6 +41,8 @@ class LittleJohnModel: ObservableObject {
       tickerSymbols = sortedSymbols
       print("Updated: \(Date())")
     }
+    
+    tickerSymbols = []
   }
   
   func availableSymbols() async throws -> [String] {

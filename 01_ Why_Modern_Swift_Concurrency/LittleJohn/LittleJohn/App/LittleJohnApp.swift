@@ -11,7 +11,7 @@ import SwiftUI
 struct LittleJohnApp: App {
     var body: some Scene {
         WindowGroup {
-          SymbolListView()
+          SymbolListView(model: LittleJohnModel())
         }
     }
 }

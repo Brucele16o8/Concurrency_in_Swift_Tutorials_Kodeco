@@ -24,12 +24,46 @@ struct SymbolListView: View {
     NavigationStack {
       // The list of stock symbols
       List {
-        
+        Section(content: {
+          if symbols.isEmpty {
+            ProgressView()
+              .padding()
+          }
+          ForEach(symbols, id: \.self) { symbolName in
+            SymbolRow(symbolName: symbolName, selected: self.$selected)
+          }
+        }, header: Header.init)
+      }
+      .listStyle(.plain)
+      .statusBarHidden(true)
+      .toolbar {
+        Button("Live ticker") {
+          if !selected.isEmpty {
+            isDisplayingTicker = true
+          }
+        }
+        .disabled(selected.isEmpty)
+      }
+      .alert("Error", isPresented: $isDisplayingError, actions: {
+        Button("Close", role: .cancel) { }
+      }, message: {
+        Text(lastErrorMessage)
+      })
+      .padding(.horizontal)
+      .task {
+        guard symbols.isEmpty else { return }
+        do {
+          symbols = try await model.availableSymbols()
+        } catch {
+          lastErrorMessage = error.localizedDescription
+        }
+      }
+      .navigationDestination(isPresented: $isDisplayingTicker) {
+        TickerView(selectedSymbols: Array(selected).sorted())
+          .environmentObject(model)
       }
     }
   }
-}
+} /// 🧱
 
-#Preview {
-  SymbolListView()
-}
+

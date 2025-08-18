@@ -9,6 +9,7 @@ import SwiftUI
 
 /// Displays a list of stocks and shows live price updates.
 struct TickerView: View {
+  @Environment(\.dismiss) var dismiss
   let selectedSymbols: [String]
   @EnvironmentObject var model: LittleJohnModel
   @Environment(\.presentationMode) var presentationMode
@@ -45,5 +46,17 @@ struct TickerView: View {
     .listStyle(.plain)
     .font(.custom("FantasqueSansMono-Regular", size: 18))
     .padding(.horizontal)
+    .task {
+      do {
+        try await model.startTicker(selectedSymbols)
+      } catch {
+        lastErrorMessage = error.localizedDescription
+      }
+    }
+    .onChange(of: model.tickerSymbols.count) { _, newValue in
+      if newValue == 0 {
+        dismiss()
+      }
+    }
   }
 }
