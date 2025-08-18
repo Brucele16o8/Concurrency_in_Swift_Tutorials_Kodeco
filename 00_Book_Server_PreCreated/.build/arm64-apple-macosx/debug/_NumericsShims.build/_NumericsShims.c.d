@@ -1,4 +1,4 @@
 dependencies: \
-  /Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study\ -\ IT/IOS\ Developer/Kodeco\ 18-11-2023/Books/08.\ Modern\ Concurrency\ in\ Swift\ -\ Working/00-book-server/.build/checkouts/swift-numerics/Sources/_NumericsShims/include/module.modulemap \
-  /Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study\ -\ IT/IOS\ Developer/Kodeco\ 18-11-2023/Books/08.\ Modern\ Concurrency\ in\ Swift\ -\ Working/00-book-server/.build/checkouts/swift-numerics/Sources/_NumericsShims/_NumericsShims.c \
-  /Users/brucele16o8/Library/CloudStorage/OneDrive-Personal/Study\ -\ IT/IOS\ Developer/Kodeco\ 18-11-2023/Books/08.\ Modern\ Concurrency\ in\ Swift\ -\ Working/00-book-server/.build/checkouts/swift-numerics/Sources/_NumericsShims/include/_NumericsShims.h
+  /Users/brucele16o8/Library/CloudStorage/Dropbox/IT/18.\ Kodeco_ios/08.\ Modern\ Concurrency\ in\ Swift/00_Book_Server_PreCreated/.build/checkouts/swift-numerics/Sources/_NumericsShims/include/module.modulemap \
+  /Users/brucele16o8/Library/CloudStorage/Dropbox/IT/18.\ Kodeco_ios/08.\ Modern\ Concurrency\ in\ Swift/00_Book_Server_PreCreated/.build/checkouts/swift-numerics/Sources/_NumericsShims/_NumericsShims.c \
+  /Users/brucele16o8/Library/CloudStorage/Dropbox/IT/18.\ Kodeco_ios/08.\ Modern\ Concurrency\ in\ Swift/00_Book_Server_PreCreated/.build/checkouts/swift-numerics/Sources/_NumericsShims/include/_NumericsShims.h

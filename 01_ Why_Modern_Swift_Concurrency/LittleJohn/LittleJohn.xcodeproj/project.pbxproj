@@ -11,10 +11,10 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		5362E2302E439F6C00CCAC4C /* Exceptions for "LittleJohn" folder in "LittleJohn" target */ = {
+		53A4284F2E5311D000B32A06 /* Exceptions for "LittleJohn" folder in "LittleJohn" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				Assets/Info.plist,
+				Info.plist,
 			);
 			target = 5365B5FF2E43936200FDB177 /* LittleJohn */;
 		};
@@ -24,7 +24,7 @@
 		5365B6022E43936200FDB177 /* LittleJohn */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				5362E2302E439F6C00CCAC4C /* Exceptions for "LittleJohn" folder in "LittleJohn" target */,
+				53A4284F2E5311D000B32A06 /* Exceptions for "LittleJohn" folder in "LittleJohn" target */,
 			);
 			path = LittleJohn;
 			sourceTree = "<group>";
